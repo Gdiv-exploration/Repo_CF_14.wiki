@@ -1,21 +1,21 @@
 ###  1. Designers: Shrirang Jahagirdar , Pavan S.Khoday , Aman Singh.
 ###  2. Clients: 
 ###  3. Users: 
- # All the clothing shops are very crowded. The salesmen and the labourers find it difficult to entertain all the customers as organizing the clothes simultaneously is a tedious task. Propose solution for this problem.
+ # All the clothing shops are very crowded. The salesmen and the labourers find it difficult to entertain all the customers as organizing the clothes simultaneously is a tedious task. Proposed solution for this problem.
 
 |QUESTIONS SUCH AS|THIS QUESTION HELPS THE DESIGNER TO|
 |-----------------|-----------------------------------|
 |1. Where the machine should be placed ?|Establish client’s objectives.|
 |2. Do u need any backup power ?|Establish client’s objectives.|	
-|3. What kind  dresses should it fold ?|Establish client’s objectives.|	
+|3. What kind  clothes should it fold ?|Establish client’s objectives.|	
 |4. What is the size of the cloth do you insert in it ?|Establish client’s objectives.|	
-|5. How many dresses do you want to fold|Establish client’s objectives.|
+|5. How many clothes do you want to fold|Establish client’s objectives.|
 |6. What’s the maximum weight should the machine have?|Identify constraints.|
 |7. What is the maximum size of the machine?|Identify constraints.|	
 |8. What is the cost of the machine ?|Identify constraints.|	
-|9. It should identify  the type of clothes|Establish functions.| 	
-|10. It should identify the number of clothes.|Establish functions.|  	
-	
+|9. It should identify  the type of clothes.|Establish functions.| 	
+|10. It should identify the number of clothes when being put into it.|Establish functions.|  	
+|11. It should display signals for different purposes|Establish functions.| 	
 ### Answers 
 	
 1. Machine should be used indoor.	
