@@ -50,12 +50,12 @@
 |OBJECTIVES|ENERGY CONSUMPTION|TYPE OF CLOTHE|SIZE OF CLOTHE|             |
 |----------|------------------|-------------|-------------|-------------|	
 |Energy consumption|***|1|1|2|
-|Type of clothe|0|***|1|1|
+|Presence of clothe in the machine before folding|0|***|1|1|
 |Size of the clothe|0|0|***|0|
 
 ### Rank of the objective  
 1. Energy consumption
-2. type of clothe
+2. Presence of clothe in the machine before folding
 3. size of clothe
 
 ### Based on the information gathered through interaction with client, initial survey and completing phase 1. The problem definition is formulated as follows
@@ -65,7 +65,7 @@
 |Design a machine for folding of only shirts and t-shirts, which should consume less energy. Cost of the machine should not exceed Rs-4000. the weights of the machine should not exceed 4 Kg. It should fold only one shirt/t-shirts at a time.|  
 
 ## 3. Identification of constraints
-1. The size of the machine should not exceed 30 inches*40 inches	
+1. The size of the machine should not exceed 50cm*60cm	
 2. The cost of the machine should not exceed 4000Rs 
 3. The weight of the machine should not exceed 3-4 kg 
 4. It should fold the dresses  of the size
@@ -80,4 +80,5 @@
 
 |PROBLEM DEFINITION VERSION 1.2|
 |------------------------------|
-|Design an attractive and efficient automatic cloth folding  machine which can be placed  indoor to fold only t-shirts/shirts and the size of the t-shirts and shirts should be in between (Small-XXL) and  it should work with less energy consumption as well. Weight of the machine should not exceed 4 kg and the dimensions of the machine should be 30 inches broad and 40 inches long. The cost of the machine should not exceed 4000 and It should fold only one cloth at a  time .It should fold dress of the size (Small-XXL)  
+|Design an attractive and efficient automatic cloth folding  machine which can be placed  indoor to fold only t-shirts/shirts and the size of the t-shirts and shirts should be in between (Small-XXL)(46cm chest - 59cm)  and  it should work with less energy consumption as well. Weight of the machine should not exceed 4 kg and the dimensions of the machine should be 50cm broad and 60cm long. The cost of the machine should not exceed 4000 and It should fold only one clothe at a  time .It should fold dress of the size (Small-XXL)(46cm chest-59cm chest)
+  
