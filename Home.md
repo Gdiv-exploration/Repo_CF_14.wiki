@@ -12,10 +12,9 @@
 |5. How many clothes do you want to fold|Establish client’s objectives.|
 |6. What’s the maximum weight should the machine have?|Identify constraints.|
 |7. What is the maximum size of the machine?|Identify constraints.|	
-|8. What is the cost of the machine ?|Identify constraints.|	
-|9. It should identify  the type of clothes.|Establish functions.| 	
-|10. It should identify the number of clothes when being put into it.|Establish functions.|  	
-|11. It should display signals for different purposes|Establish functions.| 	
+|8. What is the cost of the machine ?|Identify constraints.| 	
+|9. It should identify the number of clothes when being put into it.|Establish functions.|  	
+|10. It should display signals for different purposes|Establish functions.| 	
 ### Answers 
 	
 1. Machine should be used indoor.	
@@ -26,8 +25,8 @@
 6. The maximum weight of the machine is 5kg	
 7. The maximum size of the machine is (30 inches broad-40 inches long)	
 8. The maximum cost of machine is Rs 4000	
-9. yes	
-10. yes	
+9. yes it will identify the number of clothes we put into it	
+10. yes	it will display for different purposes
 
 |OBSERVATION FROM LIT. SURVEY|REQUIREMENTS|
 |----------------------------|------------|
