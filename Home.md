@@ -8,12 +8,12 @@
 |1. Where the machine should be placed ?|Establish client’s objectives.|
 |2. Do u need any power backup ?|Establish client’s objectives.|	
 |3. What kind  clothes should it fold ?|Establish client’s objectives.|	
-|4. What is the size of the cloth do you insert in it ?|Establish client’s objectives.|	
+|4. What is the size of the clothe do you insert in it ?|Establish client’s objectives.|	
 |5. How many clothes do you want to fold|Establish client’s objectives.|
 |6. What’s the maximum weight should the machine have?|Identify constraints.|
 |7. What is the maximum size of the machine?|Identify constraints.|	
 |8. What is the cost of the machine ?|Identify constraints.| 	
-|9. It should identify weather the cloth is there or not.|Establish functions.|  	
+|9. It should identify weather the clothe is there or not.|Establish functions.|  	
 |10. It should display signals for different purposes|Establish functions.| 	
 ### Answers 
 	
@@ -21,19 +21,19 @@
 2. Yes we need power backup. 	
 3. It should  fold  shirts and t-shirts 	
 4. We will insert the  clothes of size (Small-XXL)(46cm - 59cm)	
-5. We will insert only one cloth at a time	
+5. We will insert only one clothe at a time	
 6. The maximum weight of the machine is 5kg	
 7. The maximum size of the machine is (30 inches broad-40 inches long)	
 8. The maximum cost of machine is Rs 4000	
-9. yes it will identify weather the cloth is there or not.	
+9. yes it will identify weather the clothe is there or not.	
 10. yes	it will display for different purposes
 
 |OBSERVATION FROM LIT. SURVEY|REQUIREMENTS|
 |----------------------------|------------|
 |1. Based on the weight of the machine and ease to carry|The total weight should not exceed 4 kg| 
-|2. Based on the  cloths  we put it for to folding|The machine should fold only shirts and t-shirts|
+|2. Based on the  clothes we put it for to folding|The machine should fold only shirts and t-shirts|
 |3. Based on the cost of competing product in market|The cost of the machine should be maximum Rs-4000|
-|4. Based on folding capability of the machine|It should fold 1 cloth at a time|
+|4. Based on folding capability of the machine|It should fold 1 clothe at a time|
 	
 ## 1. Identification of client’s objectives
 * ### list of design objectives
@@ -41,22 +41,22 @@
 |-------|---------|
 |01.|Less energy consumption.|
 |02.|Machine  should able to fold only shirts and t-shirts|
-|03.|Machine should  able to fold the clothes of the size (Small-XXL)|
+|03.|Machine should  able to fold the clothes of the size (Small-XXL)(46cm - 59 cm)|
 |04.|It should consume less space and time|
 |05.|Machine should be used as friendly (easy to carry)|
 
 ## 2. Prioritization of identified design objectives
 ### Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
-|OBJECTIVES|ENERGY CONSUMPTION|TYPE OF CLOTH|SIZE OF CLOTH|             |
+|OBJECTIVES|ENERGY CONSUMPTION|TYPE OF CLOTHE|SIZE OF CLOTHE|             |
 |----------|------------------|-------------|-------------|-------------|	
 |Energy consumption|***|1|1|2|
-|Type of cloth|0|***|1|1|
-|Size of the cloth|0|0|***|0|
+|Type of clothe|0|***|1|1|
+|Size of the clothe|0|0|***|0|
 
 ### Rank of the objective  
 1. Energy consumption
-2. type of cloth
-3. size of cloth
+2. type of clothe
+3. size of clothe
 
 ### Based on the information gathered through interaction with client, initial survey and completing phase 1. The problem definition is formulated as follows
 
