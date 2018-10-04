@@ -20,10 +20,10 @@
 1. Machine should be used indoor.	
 2. Yes we need power backup. 	
 3. It should  fold  shirts and t-shirts. 	
-4. We will insert the  clothes of size (Small-XXL)(46cm - 59cm).	
+4. We will insert the  clothes of size (Small-XXL)(46cm chest - 59cm chest).	
 5. We will insert only one clothe at a time.	
 6. The maximum weight of the machine is 5kg.	
-7. The maximum size of the machine is (30 inches broad-40 inches long).	
+7. The maximum size of the machine is (50cm broad-60cm long).	
 8. The maximum cost of machine is Rs 4000.	
 9. yes it will identify weather the clothe is put in the machine or not.	
 10. yes	it will display messages for different purposes.
