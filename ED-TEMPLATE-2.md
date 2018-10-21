@@ -26,4 +26,7 @@
 ## CONCEPT-2
 ### Clothe folding machine using gears with servo motors.
 ![](https://user-images.githubusercontent.com/42964233/47271470-679e3680-d597-11e8-8a1b-12c753165c92.jpg)
+## CONCEPT-3
+### Mannual clothe folding machine.
+![](https://user-images.githubusercontent.com/42964233/47271475-71279e80-d597-11e8-8c8c-5db38f7f620b.jpg)
 
