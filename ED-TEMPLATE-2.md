@@ -4,5 +4,6 @@
 ## USE CASE DIAGRAM
 ![](https://user-images.githubusercontent.com/42964233/47271187-e1ccbc00-d593-11e8-93ab-603004306cb9.PNG)
 ## BLACK BOX REPRESENTATION
-
+![](https://user-images.githubusercontent.com/42964233/47271216-3e2fdb80-d594-11e8-90b7-042007018089.PNG)
+## GLASS BOX REPRESENTATION
 
