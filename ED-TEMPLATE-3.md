@@ -1,2 +1,12 @@
 # **PRODUCT ARCHITECTURE**
-## 1. FUNCTIONAL STRUCTURE.
+## 1.FUNCTIONAL STRUCTURE
+COMING SOON....
+## 2.CLUSTURING
+![](https://user-images.githubusercontent.com/42964233/47271743-9d441f00-d599-11e8-8418-ddd67d62c077.PNG)
+## 3.SUB SYSTEM LIST
+1. Electronics and material system.
+2. Display system.
+3. Processor and sensor system
+4. Body
+## 4.COMPONENT HERARCHY
+
