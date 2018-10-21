@@ -9,4 +9,7 @@ COMING SOON....
 3. Processor and sensor system
 4. Body
 ## 4.COMPONENT HERARCHY
+![](https://user-images.githubusercontent.com/42964233/47271741-96b5a780-d599-11e8-8fc2-596352b3f945.PNG)
+## 5.GEOMETRICAL LAYOUT.
+
 
