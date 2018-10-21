@@ -23,5 +23,7 @@
 ## CONCEPT-1 
 ### Clothe folding machine using servo motors along with hinge rods.
 ![](https://user-images.githubusercontent.com/42964233/47271464-5e14ce80-d597-11e8-8c15-346586980162.jpg)
-
+## CONCEPT-2
+### Clothe folding machine using gears with servo motors.
+![](https://user-images.githubusercontent.com/42964233/47271470-679e3680-d597-11e8-8a1b-12c753165c92.jpg)
 
