@@ -11,5 +11,6 @@ COMING SOON....
 ## 4.COMPONENT HERARCHY
 ![](https://user-images.githubusercontent.com/42964233/47271741-96b5a780-d599-11e8-8fc2-596352b3f945.PNG)
 ## 5.GEOMETRICAL LAYOUT.
+![](https://user-images.githubusercontent.com/42964233/47271748-a3d29680-d599-11e8-809f-15a61fd28700.jpg)
 
 
