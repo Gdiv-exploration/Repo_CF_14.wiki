@@ -1,6 +1,6 @@
 # **PRODUCT ARCHITECTURE**
 ## 1.FUNCTIONAL STRUCTURE
-COMING SOON....
+![](https://user-images.githubusercontent.com/42964233/47296685-ad5b0d80-d630-11e8-9891-1a9815a299be.PNG)
 ## 2.CLUSTURING
 ![](https://user-images.githubusercontent.com/42964233/47271743-9d441f00-d599-11e8-8418-ddd67d62c077.PNG)
 ## 3.SUB SYSTEM LIST
