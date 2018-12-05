@@ -29,7 +29,7 @@
  
 2. Fabric Double Fold Rolling Machine
  
-
+![](https://user-images.githubusercontent.com/42964233/49521246-0c1bd400-f8cb-11e8-9b81-a9f7392482d1.PNG)
 . 
 
 3. T- Fold
