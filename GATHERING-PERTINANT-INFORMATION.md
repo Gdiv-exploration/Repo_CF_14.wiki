@@ -33,7 +33,8 @@
 . 
 
 3. T- Fold
-  
+
+![](https://user-images.githubusercontent.com/42964233/49521263-14740f00-f8cb-11e8-8696-cc98f8c0d6ab.PNG)  
 
 4. Laundroid 
 
