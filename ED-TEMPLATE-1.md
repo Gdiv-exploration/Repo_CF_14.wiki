@@ -1,7 +1,7 @@
 ###  1. Designers: Shrirang Jahagirdar , Pavan S.Khoday , Aman Singh.
 ###  2. Clients: 
 ###  3. Users: 
- # All the clothing shops are very crowded. The salesmen and the labourers find it difficult to entertain all the customers as organizing the clothes simultaneously is a tedious task. Proposed solution for this problem.
+ ## All the clothing shops are very crowded. The salesmen and the labourers find it difficult to entertain all the customers as organizing the clothes simultaneously is a tedious task. Proposed solution for this problem.
 
 |QUESTIONS SUCH AS|THIS QUESTION HELPS THE DESIGNER TO|
 |-----------------|-----------------------------------|
@@ -80,5 +80,5 @@
 
 |PROBLEM DEFINITION VERSION 1.2|
 |------------------------------|
-|Design an attractive and efficient automatic cloth folding  machine which can be placed  indoor to fold only t-shirts/shirts and the size of the t-shirts and shirts should be in between (Small-XXL)(46cm chest - 59cm)  and  it should work with less energy consumption as well. Weight of the machine should not exceed 4 kg and the dimensions of the machine should be 50cm broad and 60cm long. The cost of the machine should not exceed 4000 and It should fold only one clothe at a  time .It should fold dress of the size (Small-XXL)(46cm chest-59cm chest)
+|Design an attractive and efficient automatic cloth folding  machine which can be placed  indoor to fold only t-shirts/shirts and the size of the t-shirts and shirts should be in between (Small-XXL)(46cm chest - 59cm)  and  it should work with less energy consumption as well. Weight of the machine should not exceed 4 kg and the dimensions of the machine should be 50cm broad and 60cm long. The cost of the machine should not exceed 4000 and It should fold only one cloth at a  time .It should fold cloth of the size (Small-XXL)(46cm chest-59cm chest)
   
