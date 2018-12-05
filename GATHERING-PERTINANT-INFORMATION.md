@@ -54,9 +54,11 @@
 
 2. Using barriers: By using the barriers in shops and malls also, we can control the rush and maintain a Queue.
 
-
+![](https://user-images.githubusercontent.com/42964233/49521324-37062800-f8cb-11e8-8db7-b0090d2bee8c.PNG)
  
-3.	Increasing the size of the shops: By increasing the size of the shops and malls also, we can control the rush and provide space for customers come, wait, buy  and leave the shop.
+3. Increasing the size of the shops: By increasing the size of the shops and malls also, we can control the rush and provide space for customers come, wait, buy  and leave the shop.
+
+
 
  
 
