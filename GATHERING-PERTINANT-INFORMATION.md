@@ -64,7 +64,7 @@ Folding Mechanism :-
 
 ![](https://user-images.githubusercontent.com/42964233/49521378-556c2380-f8cb-11e8-9e12-ea720f93bd3f.PNG)
 
-
+![](https://user-images.githubusercontent.com/42964233/49521387-5c933180-f8cb-11e8-9cab-48fe0cce5ff5.PNG)
 
 •	Author name: Sagar mehata
 •	Article title: International journal for Technological research in engineering
@@ -74,9 +74,6 @@ Folding Mechanism :-
 
 
 
-
-
-	
 
 •	Author name: Sagar mehata
 •	Article title: International journal for Technological research in engineering
