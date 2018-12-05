@@ -24,8 +24,9 @@
 
 **Existing solution to the problem**
 1. Foldimate
- 
 
+![Fig. 1](https://user-images.githubusercontent.com/42964233/49521230-01f9d580-f8cb-11e8-8463-229e6d60c6c5.PNG)
+ 
 2. Fabric Double Fold Rolling Machine
  
 
