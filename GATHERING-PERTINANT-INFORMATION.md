@@ -62,16 +62,9 @@
 
 Folding Mechanism :- 
 
+![](https://user-images.githubusercontent.com/42964233/49521378-556c2380-f8cb-11e8-9e12-ea720f93bd3f.PNG)
 
 
-
-
-
-
- 
-Schematic representation  mechanism of dress folding machine
-
- 
 
 •	Author name: Sagar mehata
 •	Article title: International journal for Technological research in engineering
