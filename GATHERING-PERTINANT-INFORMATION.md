@@ -29,8 +29,7 @@
  
 2. Fabric Double Fold Rolling Machine
  
-![](https://user-images.githubusercontent.com/42964233/49521246-0c1bd400-f8cb-11e8-9b81-a9f7392482d1.PNG)
-. 
+![](https://user-images.githubusercontent.com/42964233/49521246-0c1bd400-f8cb-11e8-9b81-a9f7392482d1.PNG) 
 
 3. T- Fold
 
@@ -38,42 +37,18 @@
 
 4. Laundroid 
 
- 
+![](https://user-images.githubusercontent.com/42964233/49521286-1fc73a80-f8cb-11e8-853a-b1242072e1aa.PNG)
 
+|SL. NO.|COMPONENTS/PARTS USED(ELECTRICAL/MECHANICAL)|MECHANISM/WORKING PRINCIPLE|LINKS|
+|-------|--------------------------------------------|---------------------------|-----|
+|01|Charging Battery|Electrolytic Reactions|https://www.google.com/url?sa=i&rct=j&q=&esrc=s&sourced=&cad=rja&uact=8&ved=2ahUKEwj1yrjMzqjdAhUbXn0KHUtgALcQjRx6BAgBEAU&url=https%3A%2F%2Fwww.fronius.com%2F2Fintralogistics%2Fbatterybatteries&psig=AOvVaw1lLVoZrpSlHdH7HqiU9mEl&ust=1536400083078956|
+|02|Motors|Fleming’s Right Hand Rule|https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj3peLQz6jdAhXEtI8KHRiNCVUQjRx6BAgBEAU&url=http%3A%2F%2Fwww.mootio-components.com%2Fmotor-current-dc-voltage-2400v-rpm-400000rpm-hc685lg_refe_016525-24.html&psig=AOvVaw07VvkGyStOwsqMubBeWrPH|
+|03|Gears|Linkage Mechanism|https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwihsdnuz6jdAhUFNI8KHXS4Bt0QjRx6BAgBEAU&url=https%3A%2F%2Fwww.pexels.com%2Fsearch%2Fgears%2F&psig=AOvVaw0h_H88ZYXs_cEiFY6TQJC4&ust=1536400456777636|
+|04|Nuts and Bolts|----|https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjSkv6X0KjdAhVFto8KHUSJDnIQjRx6BAgBEAU&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Ftitanium-nuts-and-bolts-4295034955.html&psig=AOvVaw12Vp7ZuWxikDb48JHsFUXs&ust=1536400543199332|
+|05|Crank and shaft|Sorting Mechanism|https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.mdpi.com%2Fmicromachines%2Fmicromachines-06-01023%2Farticle_deploy%2Fhtml%2Fimages%2Fmicromachines-06-01023-g001-1024.png&imgrefurl=http%3A%2F%2Fwww.mdpi.com%2F2072-666X%2F6%2F8%2F1023&docid=CQAeKt1cPq_12M&tbnid=wS0QUhWuNFvxiM%3A&vet=10ahUKEwiGkOWO0ajdAhWHYo8KHa-rBEIQMwhAKAowCg..i&w=1024&h=893&bih=662&biw=1366&q=|  	
 
-Sl No.	
-Components / Parts used	
-
-Mechanism / Working Principle Identified	
-
-
-	
-	Links
-	
-Electrical	
-Mechanical		
-01	Charging Battery	Electrolytic Reactions	https://www.google.com/url?sa=i&rct=j&q=&esrc=s&sourced=&cad=rja&uact=8&ved=2ahUKEwj1yrjMzqjdAhUbXn0KHUtgALcQjRx6BAgBEAU&url=https%3A%2F%2Fwww.fronius.com%2F2Fintralogistics%2Fbatterybatteries&psig=AOvVaw1lLVoZrpSlHdH7HqiU9mEl&ust=1536400083078956
-
-02	Motor	Fleming’s Right Hand Rule	https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj3peLQz6jdAhXEtI8KHRiNCVUQjRx6BAgBEAU&url=http%3A%2F%2Fwww.mootio-components.com%2Fmotor-current-dc-voltage-2400v-rpm-400000rpm-hc685lg_refe_016525-24.html&psig=AOvVaw07VvkGyStOwsqMubBeWrPH&ust=1536400390837716
-03	Gears	Linkage Mechanism	https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwihsdnuz6jdAhUFNI8KHXS4Bt0QjRx6BAgBEAU&url=https%3A%2F%2Fwww.pexels.com%2Fsearch%2Fgears%2F&psig=AOvVaw0h_H88ZYXs_cEiFY6TQJC4&ust=1536400456777636
-
-04	Nuts and Bolts		https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjSkv6X0KjdAhVFto8KHUSJDnIQjRx6BAgBEAU&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Ftitanium-nuts-and-bolts-4295034955.html&psig=AOvVaw12Vp7ZuWxikDb48JHsFUXs&ust=1536400543199332
-05	Ultra Sonic Sensors		https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjV4JPd0KjdAhVCro8KHSfhDXMQjRx6BAgBEAU&url=https%3A%2F%2Fcomponents101.com%2Fultrasonic-sensor-working-pinout-datasheet&psig=AOvVaw38mW5gKs1-t7_RPhKpvE_j&ust=1536400685788985
-06	Cranks and shafts	Sorting Mechanism	https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.mdpi.com%2Fmicromachines%2Fmicromachines-06-01023%2Farticle_deploy%2Fhtml%2Fimages%2Fmicromachines-06-01023-g001-1024.png&imgrefurl=http%3A%2F%2Fwww.mdpi.com%2F2072-666X%2F6%2F8%2F1023&docid=CQAeKt1cPq_12M&tbnid=wS0QUhWuNFvxiM%3A&vet=10ahUKEwiGkOWO0ajdAhWHYo8KHa-rBEIQMwhAKAowCg..i&w=1024&h=893&bih=662&biw=1366&q=Junctions%20%20in%20machines%20&ved=0ahUKEwiGkOWO0ajdAhWHYo8KHa-rBEIQMwhAKAowCg&iact=mrc&uact=8
-
-  	
-
-
-
-
-
-
-
-
-
-
-Direct solutions 
-1.	Increase the no. of labours: By increasing the number of labourers, we can control the crowd in shops and malls. Also, it can be a direct solution for unemployment. 
+## **Direct solutions** 
+1. Increase the no. of labours: By increasing the number of labourers, we can control the crowd in shops and malls. Also, it can be a direct solution for unemployment. 
 
  
 
