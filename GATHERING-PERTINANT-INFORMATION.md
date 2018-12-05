@@ -64,51 +64,48 @@ Folding Mechanism :-
 
 ![](https://user-images.githubusercontent.com/42964233/49521378-556c2380-f8cb-11e8-9e12-ea720f93bd3f.PNG)
 
+
+
 ![](https://user-images.githubusercontent.com/42964233/49521387-5c933180-f8cb-11e8-9cab-48fe0cce5ff5.PNG)
 
-•	Author name: Sagar mehata
-•	Article title: International journal for Technological research in engineering
-•	Source title : Automatic shirt folding machine
-•	Volume: Second volume
-•	 Issued  date: March 2015
+* Author name: Sagar mehata
+* Article title: International journal for Technological research in engineering
+* Source title : Automatic shirt folding machine
+* Volume: Second volume
+* Issued  date: March 2015
+
 
 
 ![](https://user-images.githubusercontent.com/42964233/49521401-6321a900-f8cb-11e8-8ba7-2bb2f975d420.PNG)
 
-•	Author name: Sagar mehata
-•	Article title: International journal for Technological research in engineering
-•	Source title : Automatic shirt folding machine
-•	Volume: Second volume
-•	 Issued  date: March 2015
+* Author name: Sagar mehata
+* Article title: International journal for Technological research in engineering
+* Source title : Automatic shirt folding machine
+* Volume: Second volume
+* Issued  date: March 2015
+
+
+## COST ESTIMATION TABLE
+|Component|Cost|
+|---------|----|
+|Charging Battery|----|
+|Motor|1500|
+|Gears|----|
+|Nuts and Bolts|----|
+|Cranks and Shafts|----|	
 
 
 
-
-COST ESTIMATION TABLE
-Components	Cost
-Charging Battery	
-DC Motor	
-Gears	
-Nuts and Bolts	
-Ultra Sonic Sensors	
-Cranks and Shafts	
-
-
-
-
-
-
-
- Refrences
-1] Badamasi Y.A. ―THE WORKING PRINCIPAL OF ARDUINO‖ Electronics, Computer and Computation (ICECCO), 2014 11th International Conference on
- [2] Cheih-Tsung ―DC Brushed Motor‖ IPEC, 2012 Conference on Power & Energy
- [3] Se Dong Min ―Measurement using ultrasonic and proximity sensor‖ Sensors Journal, IEEE (Volume: 10, Issue: 11)
- [4] http://docsasia.electrocomponents.com/webdocs/0e8 b/0900766b80e8ba21.pdf
- [5] http://arduino.cc/en/Tutorial/Ping?from=Tutorial.Ult rasoundSensor
- [6] http://www.ncert.nic.in/html/learning_basket/electri city/electricity/machine/motor.html
- [7] http://www.globalspec.com/learnmore/sensors_trans ducers_detectors/vision_sensing/color_sensors
- [8] http://autogarment.com/folding-machine-works-asfabric-folders-in-textile-mills/
- [9] http://www.flipfold.com/FlipFold-Adult-p/flip-foldadult-shirt-folder.html
+## **Refrences**
+ * Badamasi Y.A. ―THE WORKING PRINCIPAL OF ARDUINO‖ Electronics, Computer and Computation (ICECCO), 2014 11th International Conference on
+*  Cheih-Tsung ―DC Brushed Motor‖ IPEC, 2012 Conference on Power & Energy
+*  Se Dong Min ―Measurement using ultrasonic and proximity sensor‖ Sensors Journal, IEEE (Volume: 10, Issue: 11)
+*  http://docsasia.electrocomponents.com/webdocs/0e8 b/0900766b80e8ba21.pdf
+*  http://arduino.cc/en/Tutorial/Ping?from=Tutorial.Ult rasoundSensor
+*  http://www.ncert.nic.in/html/learning_basket/electri city/electricity/machine/motor.html
+*  http://www.globalspec.com/learnmore/sensors_trans ducers_detectors/vision_sensing/color_sensors
+*  http://autogarment.com/folding-machine-works-asfabric-folders-in-textile-mills/
+*  http://www.flipfold.com/FlipFold-Adult-p/flip-foldadult-shirt-folder.html
 
 
 
