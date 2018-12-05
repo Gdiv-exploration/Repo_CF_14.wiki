@@ -6,3 +6,4 @@
 # SPRINT-2
 ## ELECTRONICS AND PROGRAMMING
 ![](https://user-images.githubusercontent.com/42964233/49528175-76d40c00-f8d9-11e8-8674-aa4a5b0638fa.jpg)
+![](https://user-images.githubusercontent.com/42964233/49528193-82bfce00-f8d9-11e8-8339-c1a44c8a5047.jpg)
