@@ -50,9 +50,11 @@
 ## **Direct solutions** 
 1. Increase the no. of labours: By increasing the number of labourers, we can control the crowd in shops and malls. Also, it can be a direct solution for unemployment. 
 
- 
+ ![](https://user-images.githubusercontent.com/42964233/49521306-2b1a6600-f8cb-11e8-87c7-04b2da3f49fe.PNG)
 
-2.	 Using barriers: By using the barriers in shops and malls also, we can control the rush and maintain a Queue.
+2. Using barriers: By using the barriers in shops and malls also, we can control the rush and maintain a Queue.
+
+
  
 3.	Increasing the size of the shops: By increasing the size of the shops and malls also, we can control the rush and provide space for customers come, wait, buy  and leave the shop.
 
