@@ -48,37 +48,21 @@
 |05|Crank and shaft|Sorting Mechanism|https://www.google.com/imgres?imgurl=http%3A%2F%2Fwww.mdpi.com%2Fmicromachines%2Fmicromachines-06-01023%2Farticle_deploy%2Fhtml%2Fimages%2Fmicromachines-06-01023-g001-1024.png&imgrefurl=http%3A%2F%2Fwww.mdpi.com%2F2072-666X%2F6%2F8%2F1023&docid=CQAeKt1cPq_12M&tbnid=wS0QUhWuNFvxiM%3A&vet=10ahUKEwiGkOWO0ajdAhWHYo8KHa-rBEIQMwhAKAowCg..i&w=1024&h=893&bih=662&biw=1366&q=|  	
 
 ## **Direct solutions** 
-1. Increase the no. of labours: By increasing the number of labourers, we can control the crowd in shops and malls. Also, it can be a direct solution for unemployment. 
+### 1. Increase the no. of labours: By increasing the number of labourers, we can control the crowd in shops and malls. Also, it can be a direct solution for unemployment. 
 
  ![](https://user-images.githubusercontent.com/42964233/49521306-2b1a6600-f8cb-11e8-87c7-04b2da3f49fe.PNG)
 
-2. Using barriers: By using the barriers in shops and malls also, we can control the rush and maintain a Queue.
+### 2. Using barriers: By using the barriers in shops and malls also, we can control the rush and maintain a Queue.
 
 ![](https://user-images.githubusercontent.com/42964233/49521324-37062800-f8cb-11e8-8db7-b0090d2bee8c.PNG)
  
-3. Increasing the size of the shops: By increasing the size of the shops and malls also, we can control the rush and provide space for customers come, wait, buy  and leave the shop.
+### 3. Increasing the size of the shops: By increasing the size of the shops and malls also, we can control the rush and provide space for customers come, wait, buy  and leave the shop.
 
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
+![](https://user-images.githubusercontent.com/42964233/49521349-45ecda80-f8cb-11e8-83ba-f9ce2c72412c.PNG)
 
 Folding Mechanism :- 
-•	Placement of the cloth on the Board.
-•	Clockwise rotation of the DC motor mounted on the rod of the board to perform the first fold.
-•	Anti – clockwise rotation of the DC motor mounted on the rod of the board to perform the second fold.
-•	Upward clockwise rotation of the board to perform the half and the final fold of the cloth.
-•	Placement of the cloth on a moving board further process the cloth sorting.
+
+
 
 
 
