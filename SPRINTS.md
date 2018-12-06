@@ -9,7 +9,7 @@
 ![](https://user-images.githubusercontent.com/42964233/49561510-acaadc00-f93d-11e8-898a-07bceea1c298.PNG)
 
 ## CRANK AND SLIDER
-
+![](https://user-images.githubusercontent.com/42964233/49561518-b2082680-f93d-11e8-9691-4fef528ea5f1.PNG)
 
 ![](https://user-images.githubusercontent.com/42964233/49528219-8f442680-f8d9-11e8-9835-dde04113b396.jpg)
 
