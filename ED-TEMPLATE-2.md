@@ -31,7 +31,7 @@
 ![](https://user-images.githubusercontent.com/42964233/47271475-71279e80-d597-11e8-8c8c-5db38f7f620b.jpg)
 ## CONCEPT-4
 ### Cloth folding machine using DC motor with rack and pins
-
+![](https://user-images.githubusercontent.com/42964233/49561789-de707280-f93e-11e8-866d-6877ea556185.jpg)
 
 # **CONCEPT SELECTION**
 ### Assign weightage to each of the objective
