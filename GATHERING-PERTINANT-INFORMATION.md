@@ -87,7 +87,7 @@ Folding Mechanism :-
 
 ## COST ESTIMATION TABLE
 |Component|Quantity|Cost|
-|---------|----|
+|---------|--------|----|
 |Adapters|1 5v-2amp,1 5v-1amp|484|
 |Servo Motor Mg-995|3|1400|
 |Arduino AT-mega 2560|1|950|
