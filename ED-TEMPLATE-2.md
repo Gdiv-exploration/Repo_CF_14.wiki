@@ -44,19 +44,19 @@
 |Use of standard parts|4|
 
 ##  PUGH CHART
-|Objective|Concept-1|Concept-2|Concept-3|
-|---------|---------|---------|---------|
-|Safety|0|0|Datum|
-|Easy to use|+|+|Datum|
-|Cost|--|-|Datum|
-|Leat mannual influence|++|++|Datum|
-|Use of standard parts|-|0|Datum|
+|Objective|Concept-1|Concept-2|Concept-3|Concept-4|
+|---------|---------|---------|---------|---------|
+|Safety|0|0|Datum|0|
+|Easy to use|+|+|Datum|-|
+|Cost|--|-|Datum|-|
+|Leat mannual influence|++|++|Datum|++|
+|Use of standard parts|-|0|Datum|-|
 
-|Objective|Concept-1|Concept-2|Concept-3|
-|---------|---------|---------|---------|
-|+ Score|14|14|0|
-|- Score|10|3|0|
-|Total score|4|11|0|
+|Objective|Concept-1|Concept-2|Concept-3|Concept-4|
+|---------|---------|---------|---------|---------|
+|+ Score|14|14|0|10|
+|- Score|10|3|0|11|
+|Total score|4|11|0|-1|
 
 ## Justification
 ### Since concept-2 has scored the most ,we select concept-2 as our final design idea.
