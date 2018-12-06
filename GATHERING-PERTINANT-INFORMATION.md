@@ -86,13 +86,19 @@ Folding Mechanism :-
 
 
 ## COST ESTIMATION TABLE
-|Component|Cost|
+|Component|Quantity|Cost|
 |---------|----|
-|Charging Battery|----|
-|Motor|1500|
-|Gears|----|
-|Nuts and Bolts|----|
-|Cranks and Shafts|----|	
+|Adapters|1 5v-2amp,1 5v-1amp|484|
+|Servo Motor Mg-995|3|1400|
+|Arduino AT-mega 2560|1|950|
+|Nuts and Bolts|----|----|
+|Cranks and Shafts|3 crank,3 shaft|----|
+|Jumper wires|30|60|
+|Acryllic sheet|1-60X60|390|
+|Foam sheet|2-60X60|300|
+|Arduino cable|1|150|
+|Total||3734|
+	
 
 
 
