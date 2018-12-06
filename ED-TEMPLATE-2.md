@@ -29,6 +29,9 @@
 ## CONCEPT-3
 ### Mannual clothe folding machine.
 ![](https://user-images.githubusercontent.com/42964233/47271475-71279e80-d597-11e8-8c8c-5db38f7f620b.jpg)
+## CONCEPT-4
+### Cloth folding machine using DC motor with rack and pins
+
 
 # **CONCEPT SELECTION**
 ### Assign weightage to each of the objective
