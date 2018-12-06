@@ -1,6 +1,5 @@
-# **ED TEMPLATE-2**
-## **PROBLEM DEFINITION.**
-* Design an attractive & efficient automatic clothe folding machine which can be placed indoor to fold only t-shirts/shirts. The size of the t-shirts & shirts should be in between (small-xxl)(46cm chest-59cm chest).The machine should work with less energy consumption. Weight of the machine should not exceed 3-4 kg. The dimensions of the machine should be (50cm broad - 60 cm long). The cost of the machine should not exceed Rs 4000. It should fold only one clothe at a time. It should only fold t-shirts and shirts. 
+# **PROBLEM DEFINITION.**
+* Design an attractive & efficient automatic clothe folding machine which can be placed indoor to fold only t-shirts/shirts. The size of the t-shirts & shirts should be in between (small-large)(46cm chest-59cm chest).The machine should work with less energy consumption. Weight of the machine should not exceed 3-4 kg. The dimensions of the machine should be (50cm broad - 60 cm long). The cost of the machine should not exceed Rs 4000. It should fold only one cloth at a time. It should only fold t-shirts and shirts. 
 ## * USE CASE DIAGRAM
 ![](https://user-images.githubusercontent.com/42964233/47271187-e1ccbc00-d593-11e8-93ab-603004306cb9.PNG)
 ## * BLACK BOX REPRESENTATION
@@ -10,24 +9,24 @@
 ## *FUNCTIONAL STRUCTURE 
 |USE CASES|SUB FUNCTIONS LIST|
 |---------|------------------|
-|1.User interface|First the machine should be switched on & it will display message to put the clothe inside it. Then after putting clothe the machine make use of IR sensors to detect the clothe presence and display a message to fold the clothe if clothe is detected and the folding starts.|
-|2.Clothe identification.|By the use of IR sensors the machine would be able to identify wether the clothe is put in the  machine or not.|
-|3.Folding of clothe|After the IR sensors detects the clothe then the machine will start folding the clothe.|
-|4.Folding complete|After folding is complete the LED screen displays a message "clothe is folded" & then the user switches off the machine and takes out the folded clothe.|
+|1.User interface|First the machine should be switched on & it will display message to put the cloth inside it. Then after putting cloth the machine make use of IR sensors to detect the cloth presence and display a message to fold the cloth if cloth is detected and the folding starts.|
+|2.Cloth identification.|By the use of IR sensors the machine would be able to identify wether the cloth is put in the  machine or not.|
+|3.Folding of cloth|After the IR sensors detects the cloth then the machine will start folding the cloth.|
+|4.Folding complete|After folding is complete the LED screen displays a message "cloth is folded" & then the user switches off the machine and takes out the folded cloth.|
 ## MORPHOLOGICAL CHART
 |FUNCTIONS|MEAN-1|MEAN-2|MEAN-3|MEAN-4|
 |---------|------|------|------|------|
 |1.Display message|LED screen|Remotely controlled(wifi or blurtoooth)|mobile app|manually controlled(through paper)|
 |2.Selection of operations|buttons|mobile app|touchscreen|voice command|
-|3.Clothe identification|IR sensors|mannually|motion sensors|--------|
+|3.Cloth identification|IR sensors|mannually|motion sensors|--------|
 ## CONCEPT-1 
-### Clothe folding machine using servo motors along with hinge rods.
+### Cloth folding machine using servo motors along with hinge rods.
 ![](https://user-images.githubusercontent.com/42964233/47271464-5e14ce80-d597-11e8-8c15-346586980162.jpg)
 ## CONCEPT-2
-### Clothe folding machine using gears with servo motors.
+### Cloth folding machine using gears with servo motors.
 ![](https://user-images.githubusercontent.com/42964233/47271470-679e3680-d597-11e8-8a1b-12c753165c92.jpg)
 ## CONCEPT-3
-### Mannual clothe folding machine.
+### Mannual cloth folding machine.
 ![](https://user-images.githubusercontent.com/42964233/47271475-71279e80-d597-11e8-8c8c-5db38f7f620b.jpg)
 ## CONCEPT-4
 ### Cloth folding machine using DC motor with rack and pins
