@@ -30,3 +30,30 @@
 ### Mannual clothe folding machine.
 ![](https://user-images.githubusercontent.com/42964233/47271475-71279e80-d597-11e8-8c8c-5db38f7f620b.jpg)
 
+# **CONCEPT SELECTION**
+### Assign weightage to each of the objective
+|Objective|Weightage|
+|---------|---------|
+|Safety|4|
+|Easy to use|4|
+|cost|3|
+|Least mannual influence|5|
+|Use of standard parts|4|
+
+##  PUGH CHART
+|Objective|Concept-1|Concept-2|Concept-3|
+|---------|---------|---------|---------|
+|Safety|0|0|Datum|
+|Easy to use|+|+|Datum|
+|Cost|--|-|Datum|
+|Leat mannual influence|++|++|Datum|
+|Use of standard parts|-|0|Datum|
+
+|Objective|Concept-1|Concept-2|Concept-3|
+|---------|---------|---------|---------|
+|+ Score|14|14|0|
+|- Score|10|3|0|
+|Total score|4|11|0|
+
+## Justification
+### Since concept-2 has scored the most ,we select concept-2 as our final design idea.
