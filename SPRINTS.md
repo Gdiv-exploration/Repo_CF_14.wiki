@@ -6,6 +6,9 @@
 ![](https://user-images.githubusercontent.com/42964233/49561506-a7e62800-f93d-11e8-923a-26db9f346d61.PNG)
 
 ## Circular motor holder
+![](https://user-images.githubusercontent.com/42964233/49561510-acaadc00-f93d-11e8-898a-07bceea1c298.PNG)
+
+## CRANK AND SLIDER
 
 
 ![](https://user-images.githubusercontent.com/42964233/49528219-8f442680-f8d9-11e8-9835-dde04113b396.jpg)
